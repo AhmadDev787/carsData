@@ -1,0 +1,98 @@
+[{
+  "_id": {
+    "$oid": "68a742870cf56dd2f185713c"
+  },
+  "name": "TestBrand",
+  "slug": "brandtest-slug",
+  "createdAt": {
+    "$date": "2025-08-21T16:00:08.003Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-21T16:00:08.003Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a8b589102885f3940231d9"
+  },
+  "name": "Honda",
+  "slug": "honda",
+  "createdAt": {
+    "$date": "2025-08-22T18:23:05.958Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T18:23:05.958Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a8b593102885f3940231db"
+  },
+  "name": "Toyota",
+  "slug": "toyota",
+  "createdAt": {
+    "$date": "2025-08-22T18:23:15.305Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-22T18:23:15.305Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade2844bd85f443408e3a6"
+  },
+  "name": "Lamborghini",
+  "slug": "lamborghini",
+  "createdAt": {
+    "$date": "2025-08-26T16:36:20.062Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:36:20.062Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade5114bd85f443408e3d7"
+  },
+  "name": "Rolls Royce",
+  "slug": "rolls-royce",
+  "createdAt": {
+    "$date": "2025-08-26T16:47:13.663Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:47:13.663Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade8184bd85f443408e489"
+  },
+  "name": "Ferrari",
+  "slug": "ferrari",
+  "createdAt": {
+    "$date": "2025-08-26T17:00:08.295Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T17:00:08.295Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5d37a2781b3d3b101d4c8"
+  },
+  "name": "Lexus",
+  "slug": "lexus",
+  "createdAt": {
+    "$date": "2025-09-01T17:10:18.172Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T17:10:18.172Z"
+  },
+  "__v": 0
+}]

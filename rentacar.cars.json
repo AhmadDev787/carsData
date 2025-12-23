@@ -1,0 +1,1337 @@
+[{
+  "_id": {
+    "$oid": "68a8aa1a3ba166d5b08a8b63"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/s6mrpdjyvi2050tmztey",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755884057/car_inventory/s6mrpdjyvi2050tmztey.jpg",
+      "_id": {
+        "$oid": "68a8aa1a3ba166d5b08a8b64"
+      }
+    },
+    {
+      "public_id": "car_inventory/neeq81lomqiekesjdlmr",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755884059/car_inventory/neeq81lomqiekesjdlmr.jpg",
+      "_id": {
+        "$oid": "68a8aa1a3ba166d5b08a8b65"
+      }
+    }
+  ],
+  "name": "Toyota Corolla Altis",
+  "model": "2023",
+  "color": "White",
+  "licensePlate": "ABC-1234",
+  "chasisNumber": "CHS-TY-001",
+  "category": {
+    "$oid": "68a8b578102885f3940231d5"
+  },
+  "slug": "toyota-corolla-altis-2023",
+  "brand": {
+    "$oid": "68a8b593102885f3940231db"
+  },
+  "discountedPercentage": 0,
+  "perMonthCharges": 1500,
+  "perWeekCharges": 450,
+  "perDayCharges": 70,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Toyota Corolla Altis is one of the most reliable and fuel-efficient sedans in its category.",
+    "It offers exceptional comfort for long drives with spacious interiors.",
+    "Modern infotainment system with Bluetooth, Apple CarPlay, and Android Auto support.",
+    "Advanced safety features including airbags, ABS, and stability control.",
+    "Durable engine designed for efficiency and longevity in harsh road conditions.",
+    "Low maintenance costs and easily available spare parts.",
+    "Elegant design with aerodynamic lines and LED headlights.",
+    "Perfect balance between performance and affordability."
+  ],
+  "status": "Available",
+  "details": [
+    "Apple/Android Car",
+    "4000 Km",
+    "Deposit - 1000",
+    "Excess Claim 1500",
+    "14 km/l",
+    "5 Seats",
+    "Dual Zone Climate Control",
+    "470 Liters Tank"
+  ],
+  "faqs": [
+    {
+      "question": "What is the fuel average of Toyota Corolla Altis?",
+      "answer": "It delivers around 14 km/l under normal driving conditions.",
+      "_id": {
+        "$oid": "68a8aa1a3ba166d5b08a8b66"
+      }
+    },
+    {
+      "question": "Is this car suitable for family trips?",
+      "answer": "Yes, the spacious interior and large boot make it ideal for family use.",
+      "_id": {
+        "$oid": "68a8aa1a3ba166d5b08a8b67"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-22T17:34:18.817Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T14:49:41.544Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "68a8b79c102885f3940231e1"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/roqwyzuw5gep6ru10yud",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887394/car_inventory/roqwyzuw5gep6ru10yud.jpg",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231e2"
+      }
+    },
+    {
+      "public_id": "car_inventory/byyanfpu2i5nkhr5r718",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887405/car_inventory/byyanfpu2i5nkhr5r718.jpg",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231e3"
+      }
+    },
+    {
+      "public_id": "car_inventory/x2ollpcis6gi6q7afwuj",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887477/car_inventory/x2ollpcis6gi6q7afwuj.jpg",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231e5"
+      }
+    },
+    {
+      "public_id": "car_inventory/oiedfiy0cz2fh5wai4mp",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887502/car_inventory/oiedfiy0cz2fh5wai4mp.jpg",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231e6"
+      }
+    },
+    {
+      "public_id": "car_inventory/drjyskshcd9zrskyu8gg",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887507/car_inventory/drjyskshcd9zrskyu8gg.jpg",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231e7"
+      }
+    },
+    {
+      "public_id": "car_inventory/ghfmz0vty8ithdle5gss",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887513/car_inventory/ghfmz0vty8ithdle5gss.jpg",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231e8"
+      }
+    },
+    {
+      "public_id": "car_inventory/fiombja45gd4pcijuf8v",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887516/car_inventory/fiombja45gd4pcijuf8v.jpg",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231e9"
+      }
+    },
+    {
+      "public_id": "car_inventory/wwunxv7lctejfnh3mxve",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756037759/car_inventory/wwunxv7lctejfnh3mxve.jpg",
+      "_id": {
+        "$oid": "68ab027f33b52cb4b75be0fd"
+      }
+    }
+  ],
+  "name": "Honda Civic Oriel",
+  "model": "2022",
+  "color": "Black",
+  "licensePlate": "XYZ-5678",
+  "chasisNumber": "CHS-HN-0029",
+  "category": {
+    "$oid": "68a8b578102885f3940231d5"
+  },
+  "slug": "honda-civic-oriel-2022",
+  "brand": {
+    "$oid": "68a8b593102885f3940231db"
+  },
+  "discountedPercentage": 10,
+  "perMonthCharges": 1700,
+  "perWeekCharges": 500,
+  "perDayCharges": 80,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Honda Civic Oriel is known for its sporty design and dynamic driving experience.",
+    "Premium interior with leather seats and digital dashboard.",
+    "Excellent suspension system ensuring smooth rides even on rough roads.",
+    "Loaded with modern technology features including wireless charging.",
+    "Superior braking system with ABS and EBD for maximum safety.",
+    "Strong resale value due to its high demand in the market.",
+    "Stylish alloy rims with wide tires for added grip.",
+    "Fuel-efficient while still offering powerful acceleration."
+  ],
+  "status": "Available",
+  "details": [
+    "Apple/Android Car",
+    "4000 Km",
+    "Deposit - 1000",
+    "Excess Claim 1500",
+    "13 km/l (Mileage)",
+    "5 Seats",
+    "Electric Sunroof",
+    "450 liters Tank"
+  ],
+  "faqs": [
+    {
+      "question": "Does Honda Civic Oriel come with turbo?",
+      "answer": "Yes, it features a 1.5L turbocharged engine.",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231ea"
+      }
+    },
+    {
+      "question": "What is the boot capacity?",
+      "answer": "It offers 450 liters of boot space, ideal for luggage.",
+      "_id": {
+        "$oid": "68a8b79c102885f3940231eb"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-22T18:31:56.787Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T14:51:45.010Z"
+  },
+  "__v": 3
+},
+{
+  "_id": {
+    "$oid": "68a8b92658af2b9d8688c385"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/tix2m4did5h90yqbknmu",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887886/car_inventory/tix2m4did5h90yqbknmu.jpg",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c386"
+      }
+    },
+    {
+      "public_id": "car_inventory/e0scbq2gd9h6i9gyhis7",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887891/car_inventory/e0scbq2gd9h6i9gyhis7.jpg",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c387"
+      }
+    },
+    {
+      "public_id": "car_inventory/henknnfsawdzvsscgj7g",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887897/car_inventory/henknnfsawdzvsscgj7g.jpg",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c388"
+      }
+    },
+    {
+      "public_id": "car_inventory/i4jexpzglnfroazjxagd",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887903/car_inventory/i4jexpzglnfroazjxagd.jpg",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c389"
+      }
+    },
+    {
+      "public_id": "car_inventory/yay53vg0aucqnrzxpe9c",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887906/car_inventory/yay53vg0aucqnrzxpe9c.jpg",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c38a"
+      }
+    },
+    {
+      "public_id": "car_inventory/qitnf77fq04waspxn4ua",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887908/car_inventory/qitnf77fq04waspxn4ua.jpg",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c38b"
+      }
+    },
+    {
+      "public_id": "car_inventory/pukgjwo5xbir2y6sllxe",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887909/car_inventory/pukgjwo5xbir2y6sllxe.jpg",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c38c"
+      }
+    },
+    {
+      "public_id": "car_inventory/wqknqsucaobxp1t1onni",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755887910/car_inventory/wqknqsucaobxp1t1onni.jpg",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c38d"
+      }
+    }
+  ],
+  "name": "Honda Civic Oriel",
+  "model": "2023",
+  "color": "Black",
+  "licensePlate": "XYYZ-5678",
+  "chasisNumber": "CHS-HN-0022",
+  "category": {
+    "$oid": "68a8b578102885f3940231d5"
+  },
+  "slug": "honda-civic-oriel-2025",
+  "brand": {
+    "$oid": "68a8b589102885f3940231d9"
+  },
+  "discountedPercentage": 10,
+  "perMonthCharges": 1700,
+  "perWeekCharges": 500,
+  "perDayCharges": 80,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Toyota Corolla Altis is one of the most reliable and fuel-efficient sedans in its category.",
+    "It offers exceptional comfort for long drives with spacious interiors.",
+    "Modern infotainment system with Bluetooth, Apple CarPlay, and Android Auto support.",
+    "Advanced safety features including airbags, ABS, and stability control.",
+    "Durable engine designed for efficiency and longevity in harsh road conditions.",
+    "Low maintenance costs and easily available spare parts.",
+    "Elegant design with aerodynamic lines and LED headlights.",
+    "Perfect balance between performance and affordability."
+  ],
+  "status": "Booked",
+  "details": [
+    "1800cc Dual VVT-i",
+    "200 km/h",
+    "Automatic CVT",
+    "Petrol",
+    "14 km/l",
+    "5 Seats",
+    "Dual Zone Climate Control",
+    "470 Liters Tank"
+  ],
+  "faqs": [
+    {
+      "question": "What is the fuel average of Toyota Corolla Altis?",
+      "answer": "It delivers around 14 km/l under normal driving conditions.",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c38e"
+      }
+    },
+    {
+      "question": "Is this car suitable for family trips?",
+      "answer": "Yes, the spacious interior and large boot make it ideal for family use.",
+      "_id": {
+        "$oid": "68a8b92658af2b9d8688c38f"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-22T18:38:30.652Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-24T17:09:43.463Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a9950c2b0fe6adb430ebfc"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/dbvvluos7ejijlrdg5si",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755944194/car_inventory/dbvvluos7ejijlrdg5si.jpg",
+      "_id": {
+        "$oid": "68a9950c2b0fe6adb430ebfd"
+      }
+    },
+    {
+      "public_id": "car_inventory/dpmbzcskvifoyygpthzu",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755944196/car_inventory/dpmbzcskvifoyygpthzu.jpg",
+      "_id": {
+        "$oid": "68a9950c2b0fe6adb430ebfe"
+      }
+    },
+    {
+      "public_id": "car_inventory/skaxdu5wwflhcimvjtjp",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755944205/car_inventory/skaxdu5wwflhcimvjtjp.jpg",
+      "_id": {
+        "$oid": "68a9950c2b0fe6adb430ebff"
+      }
+    }
+  ],
+  "name": "Suzuki Swift GLX",
+  "model": "2023",
+  "color": "Red",
+  "licensePlate": "SWT-7789",
+  "chasisNumber": "CHS-SZ-003",
+  "category": {
+    "$oid": "68a8b578102885f3940231d5"
+  },
+  "slug": "suzuki-swift-glx-2023",
+  "brand": {
+    "$oid": "68a8b593102885f3940231db"
+  },
+  "discountedPercentage": 15,
+  "perMonthCharges": 1200,
+  "perWeekCharges": 350,
+  "perDayCharges": 55,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Suzuki Swift GLX is a compact hatchback designed for city driving.",
+    "Excellent fuel economy makes it cost-effective for daily commuters.",
+    "Sporty look with bold front grille and LED lights.",
+    "Compact size ensures easy parking and maneuverability.",
+    "Latest infotainment system with 9-inch touchscreen.",
+    "Dual airbags and ABS for safety.",
+    "Low maintenance costs with widely available parts.",
+    "Perfect for young drivers and small families."
+  ],
+  "status": "Available",
+  "details": [
+    "Apple/Android Car",
+    "4000 Km",
+    "Deposit - 1000",
+    "Excess Claim 1500",
+    "16 km/l (Mileage)",
+    "5 Seats",
+    "Touchscreen with Navigation",
+    "265 liters Tank"
+  ],
+  "faqs": [
+    {
+      "question": "Is Swift good for long trips?",
+      "answer": "Yes, although compact, it offers comfort and good mileage for long drives.",
+      "_id": {
+        "$oid": "68a9950c2b0fe6adb430ec00"
+      }
+    },
+    {
+      "question": "What safety features does it have?",
+      "answer": "It comes with airbags, ABS, and seatbelt reminders.",
+      "_id": {
+        "$oid": "68a9950c2b0fe6adb430ec01"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-23T10:16:44.947Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T14:48:39.484Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "68a9991c2b0fe6adb430ec0e"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/yjt7sfolemnhnd2xkyot",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945112/car_inventory/yjt7sfolemnhnd2xkyot.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec0f"
+      }
+    },
+    {
+      "public_id": "car_inventory/lxqboymfzurqjl3h24tm",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945132/car_inventory/lxqboymfzurqjl3h24tm.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec10"
+      }
+    },
+    {
+      "public_id": "car_inventory/cyk5xpnoaaibrlfeorhs",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945140/car_inventory/cyk5xpnoaaibrlfeorhs.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec11"
+      }
+    },
+    {
+      "public_id": "car_inventory/dnl2a9gfppjarfcixwoy",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945158/car_inventory/dnl2a9gfppjarfcixwoy.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec12"
+      }
+    },
+    {
+      "public_id": "car_inventory/emtyawxjhdyllrznzgao",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945172/car_inventory/emtyawxjhdyllrznzgao.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec13"
+      }
+    },
+    {
+      "public_id": "car_inventory/aco6z2f6oflagblyggck",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945182/car_inventory/aco6z2f6oflagblyggck.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec14"
+      }
+    },
+    {
+      "public_id": "car_inventory/urrphhucorp1bhgms3l9",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945190/car_inventory/urrphhucorp1bhgms3l9.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec15"
+      }
+    },
+    {
+      "public_id": "car_inventory/usg2oye4cczi5q8cez2v",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945225/car_inventory/usg2oye4cczi5q8cez2v.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec16"
+      }
+    },
+    {
+      "public_id": "car_inventory/qeey20ylvs0dwet6y6ni",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945236/car_inventory/qeey20ylvs0dwet6y6ni.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec17"
+      }
+    },
+    {
+      "public_id": "car_inventory/xama50tvxd9ohumaqbti",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1755945244/car_inventory/xama50tvxd9ohumaqbti.jpg",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec18"
+      }
+    }
+  ],
+  "name": "Kia Sportage",
+  "model": "2023",
+  "color": "Silver",
+  "licensePlate": "KIA-9087",
+  "chasisNumber": "CHS-KIA-004",
+  "category": {
+    "$oid": "68a8b578102885f3940231d5"
+  },
+  "slug": "kia-sportage-2023",
+  "brand": {
+    "$oid": "68a8b593102885f3940231db"
+  },
+  "discountedPercentage": 8,
+  "perMonthCharges": 2200,
+  "perWeekCharges": 650,
+  "perDayCharges": 95,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Kia Sportage is a compact SUV combining style, comfort, and performance.",
+    "Spacious interior with leather seats and premium finishing.",
+    "Comes with advanced driver assistance features like lane-keep assist.",
+    "Strong and durable build quality ideal for Pakistani roads.",
+    "Powerful AC system suited for all weather conditions.",
+    "Smooth automatic transmission for effortless driving.",
+    "Great resale value and wide service network.",
+    "Perfect for families and long-distance travelers."
+  ],
+  "status": "Booked",
+  "details": [
+    "2000cc",
+    "210 km/h",
+    "6-Speed Automatic",
+    "Petrol",
+    "11 km/l (Mileage)",
+    "5 Seats",
+    "10-inch touchscreen",
+    "491 liters Tank"
+  ],
+  "faqs": [
+    {
+      "question": "Is Kia Sportage good for long trips?",
+      "answer": "Yes, it is designed for both city and highway comfort.",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec19"
+      }
+    },
+    {
+      "question": "Does it come with AWD?",
+      "answer": "Yes, higher trims include AWD option.",
+      "_id": {
+        "$oid": "68a9991c2b0fe6adb430ec1a"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-23T10:34:04.659Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-28T16:47:51.984Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade4314bd85f443408e3aa"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/nevfq3lfr42utd3j05os",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756226595/car_inventory/nevfq3lfr42utd3j05os.jpg",
+      "_id": {
+        "$oid": "68ade4314bd85f443408e3ab"
+      }
+    },
+    {
+      "public_id": "car_inventory/gjz0kxzrkhhql2bxandz",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756226600/car_inventory/gjz0kxzrkhhql2bxandz.jpg",
+      "_id": {
+        "$oid": "68ade4314bd85f443408e3ac"
+      }
+    },
+    {
+      "public_id": "car_inventory/v9pi7jpjeh2h7r3fa2h3",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756226604/car_inventory/v9pi7jpjeh2h7r3fa2h3.jpg",
+      "_id": {
+        "$oid": "68ade4314bd85f443408e3ad"
+      }
+    },
+    {
+      "public_id": "car_inventory/zqqxvi2hjeifp1wosrho",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756226606/car_inventory/zqqxvi2hjeifp1wosrho.jpg",
+      "_id": {
+        "$oid": "68ade4314bd85f443408e3ae"
+      }
+    },
+    {
+      "public_id": "car_inventory/etde37ot8cjgemjyllxd",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756226608/car_inventory/etde37ot8cjgemjyllxd.jpg",
+      "_id": {
+        "$oid": "68ade4314bd85f443408e3af"
+      }
+    }
+  ],
+  "name": "Lamborghini Huracán EVO",
+  "model": "2023",
+  "color": "Yellow",
+  "licensePlate": "DXB-1001",
+  "chasisNumber": "LAMBO-HUR-2023-001",
+  "category": {
+    "$oid": "68ade2724bd85f443408e3a4"
+  },
+  "slug": "lamborghini-huracan-evo-2023",
+  "brand": {
+    "$oid": "68ade2844bd85f443408e3a6"
+  },
+  "discountedPercentage": 10,
+  "perMonthCharges": 95000,
+  "perWeekCharges": 28000,
+  "perDayCharges": 5000,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Huracán EVO is powered by a naturally aspirated V10 engine that delivers breathtaking acceleration and a top speed exceeding 325 km/h.",
+    "Equipped with Lamborghini Dinamica Veicolo Integrata (LDVI), the car continuously adapts its performance to the driver’s intentions and road conditions.",
+    "Aerodynamically refined body ensures enhanced downforce and reduced drag for superior handling.",
+    "Interior features premium Alcantara upholstery with customizable color options tailored to match driver preferences.",
+    "Advanced infotainment system includes an 8.4-inch HMI touchscreen for navigation, media, and real-time car data.",
+    "Carbon-ceramic brakes provide unmatched stopping power and enhanced safety even at extreme speeds.",
+    "Electrohydraulic multi-plate clutch provides lightning-fast gear shifts ensuring an exhilarating driving experience.",
+    "Rear-wheel steering adds agility at low speeds and stability during high-speed maneuvers.",
+    "Digital cockpit displays detailed performance data including G-force metrics and torque distribution.",
+    "High-performance suspension system with magnetorheological dampers ensures ultimate comfort and control."
+  ],
+  "status": "Available",
+  "details": [
+    "Cruise Control",
+    "4000 Km",
+    "Deposit - 1000",
+    "Excess Claim - 1500",
+    "Engine 5.2L V10",
+    "640 HP",
+    "7-speed dual-clutch",
+    "Top Speed 325 km/h",
+    "0-100 km/h  2.9 sec",
+    "Seating Capacity 2"
+  ],
+  "faqs": [
+    {
+      "question": "Is there a mileage limit on daily rental?",
+      "answer": "Yes, the daily rental includes 250 km. Additional kilometers will be charged at AED 15/km.",
+      "_id": {
+        "$oid": "68ade4314bd85f443408e3b0"
+      }
+    },
+    {
+      "question": "Do you require a security deposit?",
+      "answer": "Yes, a refundable deposit of AED 5,000 is required.",
+      "_id": {
+        "$oid": "68ade4314bd85f443408e3b1"
+      }
+    },
+    {
+      "question": "What documents are needed for booking?",
+      "answer": "or residents: Emirates ID and UAE driving license. For tourists: passport, visa, and international driving license.",
+      "_id": {
+        "$oid": "68ade4314bd85f443408e3b2"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-26T16:43:29.461Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T16:43:29.461Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade6c94bd85f443408e3db"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/arcwns7xisun13wjqrvg",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227272/car_inventory/arcwns7xisun13wjqrvg.jpg",
+      "_id": {
+        "$oid": "68ade6c94bd85f443408e3dc"
+      }
+    },
+    {
+      "public_id": "car_inventory/viqexnzlxoulycfvgydy",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227333/car_inventory/viqexnzlxoulycfvgydy.jpg",
+      "_id": {
+        "$oid": "68ade7094bd85f443408e411"
+      }
+    },
+    {
+      "public_id": "car_inventory/kikilo1hb12tq0pauf7r",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227335/car_inventory/kikilo1hb12tq0pauf7r.jpg",
+      "_id": {
+        "$oid": "68ade7094bd85f443408e412"
+      }
+    },
+    {
+      "public_id": "car_inventory/e536dmdlmlficj46bkry",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227336/car_inventory/e536dmdlmlficj46bkry.jpg",
+      "_id": {
+        "$oid": "68ade7094bd85f443408e413"
+      }
+    }
+  ],
+  "name": "Rolls-Royce Cullinan",
+  "model": "2022",
+  "color": "White",
+  "licensePlate": "DXB-2002",
+  "chasisNumber": "RR-CUL-2022-002",
+  "category": {
+    "$oid": "68ade5034bd85f443408e3d5"
+  },
+  "slug": "rolls-royce-cullinan-2022",
+  "brand": {
+    "$oid": "68ade5114bd85f443408e3d7"
+  },
+  "discountedPercentage": 15,
+  "perMonthCharges": 85000,
+  "perWeekCharges": 45000,
+  "perDayCharges": 2500,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Rolls-Royce Cullinan is the ultimate luxury SUV that combines unmatched elegance with off-road capability.",
+    "Handcrafted interiors feature natural-grain leather, lambswool floor mats, and bespoke wood veneers.",
+    "Rear coach doors open with a signature Rolls-Royce style, creating a majestic entrance and exit for passengers.",
+    "The SUV is powered by a 6.75L V12 twin-turbocharged engine producing 563 horsepower.",
+    "Equipped with an advanced air suspension system that self-adjusts for maximum comfort on any terrain.",
+    "Cutting-edge infotainment system integrates seamlessly with Apple CarPlay and rear entertainment screens.",
+    "Enhanced cabin insulation ensures an ultra-quiet ride, even at high speeds.",
+    "Cargo compartment includes a deployable picnic bench for outdoor luxury experiences."
+  ],
+  "status": "Available",
+  "details": [
+    "Apple/Android Car",
+    "4000 Km",
+    "Deposit - 1000",
+    "Excess Claim 1500",
+    "Engine 6.75L V12",
+    "563 HP",
+    "8-speed automatic",
+    "250 km/h",
+    "0-100 km/h 5.2 sec",
+    "Seating Capacity 5"
+  ],
+  "faqs": [
+    {
+      "question": "Can this SUV be delivered to my hotel?",
+      "answer": "Yes, free delivery is available within Dubai city limits.",
+      "_id": {
+        "$oid": "68ade6c94bd85f443408e3dd"
+      }
+    },
+    {
+      "question": "Is chauffeur service available?",
+      "answer": "Yes, chauffeur-driven rentals are available at additional cost.",
+      "_id": {
+        "$oid": "68ade6c94bd85f443408e3de"
+      }
+    },
+    {
+      "question": "Do you offer daily and monthly rental packages?",
+      "answer": "Yes, flexible rental plans are available for daily, weekly, and monthly use.",
+      "_id": {
+        "$oid": "68ade6c94bd85f443408e3df"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-26T16:54:33.395Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T14:45:58.906Z"
+  },
+  "__v": 2
+},
+{
+  "_id": {
+    "$oid": "68ade96a4bd85f443408e48d"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/gzj1myasgquu5klbadsf",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227945/car_inventory/gzj1myasgquu5klbadsf.jpg",
+      "_id": {
+        "$oid": "68ade96a4bd85f443408e48e"
+      }
+    },
+    {
+      "public_id": "car_inventory/i07aphbqysvuzfe5a3do",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227967/car_inventory/i07aphbqysvuzfe5a3do.jpg",
+      "_id": {
+        "$oid": "68ade9884bd85f443408e4ee"
+      }
+    },
+    {
+      "public_id": "car_inventory/m8d2t3pv5crevinuindv",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227971/car_inventory/m8d2t3pv5crevinuindv.jpg",
+      "_id": {
+        "$oid": "68ade9884bd85f443408e4ef"
+      }
+    },
+    {
+      "public_id": "car_inventory/kn5dge6a5mevjoc3wc0x",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227973/car_inventory/kn5dge6a5mevjoc3wc0x.jpg",
+      "_id": {
+        "$oid": "68ade9884bd85f443408e4f0"
+      }
+    },
+    {
+      "public_id": "car_inventory/kl9b4ukhslrmj5bq9uzj",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756227974/car_inventory/kl9b4ukhslrmj5bq9uzj.jpg",
+      "_id": {
+        "$oid": "68ade9884bd85f443408e4f1"
+      }
+    }
+  ],
+  "name": "Ferrari F8 Tributo",
+  "model": "2023",
+  "color": "Red",
+  "licensePlate": "DXB-3003",
+  "chasisNumber": "FER-F8-2023-003",
+  "category": {
+    "$oid": "68ade5034bd85f443408e3d5"
+  },
+  "slug": "ferrari-f8-tributo-2023",
+  "brand": {
+    "$oid": "68ade8184bd85f443408e489"
+  },
+  "discountedPercentage": 20,
+  "perMonthCharges": 92000,
+  "perWeekCharges": 27000,
+  "perDayCharges": 4800,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "Ferrari F8 Tributo delivers raw performance with a twin-turbo V8 producing 710 HP.",
+    "Aerodynamic design inspired by Ferrari’s racing heritage enhances handling and speed.",
+    "Interior designed for driver-centric control, offering premium leather and carbon trims.",
+    "Manettino dial allows quick switching between different driving modes.",
+    "Lightweight chassis contributes to improved agility and responsiveness.",
+    "Infotainment system provides real-time vehicle data and Apple CarPlay support.",
+    "Performance exhaust gives an unmistakable Ferrari roar at high revs.",
+    "20-inch alloy wheels designed to improve grip and reduce drag.",
+    "Advanced stability control ensures safety during aggressive driving."
+  ],
+  "status": "Available",
+  "details": [
+    "Parking Sensors",
+    "2000 Km",
+    "Deposit - 1000",
+    "Excess Claim - 1500",
+    "Engine 3.9L V8 Twin-Turbo",
+    "710 HP",
+    "7-speed dual-clutch",
+    "Top Speed  340 km/h",
+    "0-100 km/h 2.9 sec",
+    "Seating Capacity 2"
+  ],
+  "faqs": [
+    {
+      "question": "Is insurance included in rental?",
+      "answer": "Yes, basic insurance is included. Full coverage can be added for an extra fee.",
+      "_id": {
+        "$oid": "68ade96a4bd85f443408e48f"
+      }
+    },
+    {
+      "question": "What fuel type is required?",
+      "answer": "Super unleaded petrol is required for optimum performance.",
+      "_id": {
+        "$oid": "68ade96a4bd85f443408e490"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-26T17:05:46.870Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-26T17:06:16.114Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "68b4395d0d9aed1e40b4b750"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/rz3nmiwby8dnit08mmx1",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756641629/car_inventory/rz3nmiwby8dnit08mmx1.jpg",
+      "_id": {
+        "$oid": "68b4395d0d9aed1e40b4b751"
+      }
+    },
+    {
+      "public_id": "car_inventory/npbkmgbhjxre3jmbva7b",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756641666/car_inventory/npbkmgbhjxre3jmbva7b.jpg",
+      "_id": {
+        "$oid": "68b439850d9aed1e40b4b7a0"
+      }
+    },
+    {
+      "public_id": "car_inventory/agtkg7xlb3kl0pq88vpa",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756641667/car_inventory/agtkg7xlb3kl0pq88vpa.jpg",
+      "_id": {
+        "$oid": "68b439850d9aed1e40b4b7a1"
+      }
+    },
+    {
+      "public_id": "car_inventory/ufwk1ch9ehsbvxhkugxo",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756641669/car_inventory/ufwk1ch9ehsbvxhkugxo.jpg",
+      "_id": {
+        "$oid": "68b439850d9aed1e40b4b7a2"
+      }
+    }
+  ],
+  "name": "Lamborghini Urus",
+  "model": "2025",
+  "color": "Black",
+  "licensePlate": "LXU-1225",
+  "chasisNumber": "LMB-UR-1234",
+  "category": {
+    "$oid": "68ade5034bd85f443408e3d5"
+  },
+  "slug": "lamborghini-urus-2025",
+  "brand": {
+    "$oid": "68ade2844bd85f443408e3a6"
+  },
+  "discountedPercentage": 20,
+  "perMonthCharges": 350,
+  "perWeekCharges": 1050,
+  "perDayCharges": 2850,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Urus is powered by a naturally aspirated V10 engine that delivers breathtaking acceleration and a top speed exceeding 325 km/h.",
+    "Premium interior with leather seats and digital dashboard.",
+    "Modern infotainment system with Bluetooth, Apple CarPlay, and Android Auto support.",
+    "Interior features premium Alcantara upholstery with customizable color options tailored to match driver preferences.",
+    "Advanced infotainment system includes an 8.4-inch HMI touchscreen for navigation, media, and real-time car data.",
+    "Dual airbags and ABS for safety.",
+    "Enhanced cabin insulation ensures an ultra-quiet ride, even at high speeds.",
+    "Fuel-efficient while still offering powerful acceleration.",
+    "Advanced stability control ensures safety during aggressive driving.",
+    "High-performance suspension system with magnetorheological dampers ensures ultimate comfort and control."
+  ],
+  "status": "Available",
+  "details": [
+    "Parking Sensors",
+    "2000 Km",
+    "Deposit - 1000",
+    "Excess Claim - 1500",
+    "14 km/l",
+    "5 Seats",
+    "8-speed automatic",
+    "Top Speed 325 km/h",
+    "0-100 km/h 2.9 sec"
+  ],
+  "faqs": [
+    {
+      "question": "Can this SUV be delivered to my hotel?",
+      "answer": "Yes, free delivery is available within Dubai city limits.",
+      "_id": {
+        "$oid": "68b4395d0d9aed1e40b4b752"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-31T12:00:29.881Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T12:01:09.566Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "68b43acb0d9aed1e40b4b7d4"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/uo9ssae2ibvggfw6advd",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756641995/car_inventory/uo9ssae2ibvggfw6advd.jpg",
+      "_id": {
+        "$oid": "68b43acb0d9aed1e40b4b7d5"
+      }
+    },
+    {
+      "public_id": "car_inventory/dnb6dseaw4vyiwfdlldk",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756642017/car_inventory/dnb6dseaw4vyiwfdlldk.jpg",
+      "_id": {
+        "$oid": "68b43ae30d9aed1e40b4b870"
+      }
+    },
+    {
+      "public_id": "car_inventory/xoyjpl3v9qiwjhdwsxcm",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756642018/car_inventory/xoyjpl3v9qiwjhdwsxcm.jpg",
+      "_id": {
+        "$oid": "68b43ae30d9aed1e40b4b871"
+      }
+    }
+  ],
+  "name": "Lamborghini Aventador",
+  "model": "2020",
+  "color": "Gray",
+  "licensePlate": "LXA-1220",
+  "chasisNumber": "LMB-AV-1234",
+  "category": {
+    "$oid": "68ade2724bd85f443408e3a4"
+  },
+  "slug": "lamborghini-aventador-2020",
+  "brand": {
+    "$oid": "68ade2844bd85f443408e3a6"
+  },
+  "discountedPercentage": 15,
+  "perMonthCharges": 400,
+  "perWeekCharges": 2000,
+  "perDayCharges": 12500,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Aventador is powered by a naturally aspirated V10 engine that delivers breathtaking acceleration and a top speed exceeding 325 km/h.",
+    "Premium interior with leather seats and digital dashboard.",
+    "Excellent suspension system ensuring smooth rides even on rough roads.",
+    "Loaded with modern technology features including wireless charging.",
+    "Lightweight chassis contributes to improved agility and responsiveness.",
+    "Carbon-ceramic brakes provide unmatched stopping power and enhanced safety even at extreme speeds.",
+    "Low maintenance costs with widely available parts.",
+    "Cargo compartment includes a deployable picnic bench for outdoor luxury experiences."
+  ],
+  "status": "Available",
+  "details": [
+    "Parking Sensors",
+    "4000 Km",
+    "Deposit - 1000",
+    "Excess Claim - 1500",
+    "Engine 5.2L V10",
+    "710 HP",
+    "Electric Sunroof",
+    "470 Liters Tank",
+    "0-100 km/h 2.9 sec",
+    "Seating Capacity 2"
+  ],
+  "faqs": [
+    {
+      "question": "Is there a mileage limit on daily rental?",
+      "answer": "Yes, the daily rental includes 250 km. Additional kilometers will be charged at AED 15/km.",
+      "_id": {
+        "$oid": "68b43acb0d9aed1e40b4b7d6"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-08-31T12:06:35.907Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T12:06:59.021Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "68b5d4942781b3d3b101d4cc"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/zuyxobfrhffjoo2bg5wm",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756746900/car_inventory/zuyxobfrhffjoo2bg5wm.jpg",
+      "_id": {
+        "$oid": "68b5d4942781b3d3b101d4cd"
+      }
+    },
+    {
+      "public_id": "car_inventory/dnrfjrq5pvzpi3v8fpdx",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756746981/car_inventory/dnrfjrq5pvzpi3v8fpdx.jpg",
+      "_id": {
+        "$oid": "68b5d4e92781b3d3b101d55a"
+      }
+    },
+    {
+      "public_id": "car_inventory/fsqtttxrflkkutrx0bhc",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756746985/car_inventory/fsqtttxrflkkutrx0bhc.jpg",
+      "_id": {
+        "$oid": "68b5d4e92781b3d3b101d55b"
+      }
+    }
+  ],
+  "name": "Lexus LLI",
+  "model": "2024",
+  "color": "Red",
+  "licensePlate": "LX-2420",
+  "chasisNumber": "LX-LLI-1234",
+  "category": {
+    "$oid": "68a8b578102885f3940231d5"
+  },
+  "slug": "lexus-lli-2024",
+  "brand": {
+    "$oid": "68b5d37a2781b3d3b101d4c8"
+  },
+  "discountedPercentage": 10,
+  "perMonthCharges": 10200,
+  "perWeekCharges": 2150,
+  "perDayCharges": 350,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "LEXUS LLI delivers raw performance with a twin-turbo V8 producing 710 HP.",
+    "It offers exceptional comfort for long drives with spacious interiors.",
+    "Aerodynamically refined body ensures enhanced downforce and reduced drag for superior handling.",
+    "Manettino dial allows quick switching between different driving modes.",
+    "Lightweight chassis contributes to improved agility and responsiveness.",
+    "Carbon-ceramic brakes provide unmatched stopping power and enhanced safety even at extreme speeds.",
+    "Low maintenance costs with widely available parts.",
+    "Fuel-efficient while still offering powerful acceleration.",
+    "Advanced stability control ensures safety during aggressive driving."
+  ],
+  "status": "Available",
+  "details": [
+    "Parking Sensors",
+    "4000 Km",
+    "Deposit - 1000",
+    "Excess Claim - 1500",
+    "14 km/l",
+    "710 HP",
+    "8-speed automatic",
+    "450 liters Tank",
+    "0-100 km/h 5.2 sec",
+    "Seating Capacity 5"
+  ],
+  "faqs": [
+    {
+      "question": "What is the fuel average of Toyota Corolla Altis?",
+      "answer": "Yes, it features a 1.5L turbocharged engine.",
+      "_id": {
+        "$oid": "68b5d4942781b3d3b101d4ce"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-09-01T17:15:00.381Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T17:16:25.755Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "68b5d7292781b3d3b101d55d"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/pkw72gchdvzwyzzhvilr",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756747561/car_inventory/pkw72gchdvzwyzzhvilr.jpg",
+      "_id": {
+        "$oid": "68b5d7292781b3d3b101d55e"
+      }
+    },
+    {
+      "public_id": "car_inventory/hyrcel6rhgc3lssj2u4t",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756747722/car_inventory/hyrcel6rhgc3lssj2u4t.jpg",
+      "_id": {
+        "$oid": "68b5d7d12781b3d3b101d638"
+      }
+    },
+    {
+      "public_id": "car_inventory/n6o3b5bksnnfo9glwkeh",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756747726/car_inventory/n6o3b5bksnnfo9glwkeh.jpg",
+      "_id": {
+        "$oid": "68b5d7d12781b3d3b101d639"
+      }
+    },
+    {
+      "public_id": "car_inventory/uus8ob3g60ysu02wy2na",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756747729/car_inventory/uus8ob3g60ysu02wy2na.jpg",
+      "_id": {
+        "$oid": "68b5d7d12781b3d3b101d63a"
+      }
+    }
+  ],
+  "name": "Lamborghini Sian",
+  "model": "2023",
+  "color": "Golden",
+  "licensePlate": "LXS-1223",
+  "chasisNumber": "LMB-SN-1234",
+  "category": {
+    "$oid": "68ade2724bd85f443408e3a4"
+  },
+  "slug": "lamborghini-sian-2023",
+  "brand": {
+    "$oid": "68ade2844bd85f443408e3a6"
+  },
+  "discountedPercentage": 20,
+  "perMonthCharges": 11500,
+  "perWeekCharges": 2900,
+  "perDayCharges": 400,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "Lamborghini Sian delivers raw performance with a twin-turbo V8 producing 710 HP.",
+    "Premium interior with leather seats and digital dashboard.",
+    "Sporty look with bold front grille and LED lights.",
+    "Interior features premium Alcantara upholstery with customizable color options tailored to match driver preferences.",
+    "Equipped with an advanced air suspension system that self-adjusts for maximum comfort on any terrain."
+  ],
+  "status": "Available",
+  "details": [
+    "Parking Sensors",
+    "2000 Km",
+    "Deposit - 1000",
+    "Excess Claim - 1500",
+    "Engine 5.2L V10",
+    "640 HP",
+    "7-speed dual-clutch",
+    "470 Liters Tank"
+  ],
+  "faqs": [
+    {
+      "question": "Is insurance included in rental?",
+      "answer": "Yes, basic insurance is included. Full coverage can be added for an extra fee.",
+      "_id": {
+        "$oid": "68b5d7292781b3d3b101d55f"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-09-01T17:26:01.343Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T17:28:49.435Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "68b5d8e92781b3d3b101d63c"
+  },
+  "carImages": [
+    {
+      "public_id": "car_inventory/qcjjg4vehrglcdhsij8c",
+      "url": "https://res.cloudinary.com/dim9qxmvt/image/upload/v1756748009/car_inventory/qcjjg4vehrglcdhsij8c.jpg",
+      "_id": {
+        "$oid": "68b5d8e92781b3d3b101d63d"
+      }
+    }
+  ],
+  "name": "Toyota Land Cruiser",
+  "model": "2025",
+  "color": "Black",
+  "licensePlate": "TLC-1225",
+  "chasisNumber": "TY-LC-025",
+  "category": {
+    "$oid": "68ade5034bd85f443408e3d5"
+  },
+  "slug": "toyota-land-cruiser-2025",
+  "brand": {
+    "$oid": "68a8b593102885f3940231db"
+  },
+  "discountedPercentage": 10,
+  "perMonthCharges": 4300,
+  "perWeekCharges": 950,
+  "perDayCharges": 150,
+  "availableIn": [
+    "UAE"
+  ],
+  "description": [
+    "The Toyota Land Cruiser is one of the most reliable and fuel-efficient sedans in its category.",
+    "Premium interior with leather seats and digital dashboard.",
+    "Modern infotainment system with Bluetooth, Apple CarPlay, and Android Auto support.",
+    "Manettino dial allows quick switching between different driving modes.",
+    "Latest infotainment system with 9-inch touchscreen.",
+    "Dual airbags and ABS for safety.",
+    "Performance exhaust gives an unmistakable Ferrari roar at high revs."
+  ],
+  "status": "Available",
+  "details": [
+    "Parking Sensors",
+    "2000 Km",
+    "Deposit - 1000",
+    "Excess Claim - 1500",
+    "Engine 6.75L V12",
+    "710 HP",
+    "Touchscreen with Navigation",
+    "470 Liters Tank",
+    "0-100 km/h 5.2 sec",
+    "Seating Capacity 7"
+  ],
+  "faqs": [
+    {
+      "question": "Is there a mileage limit on daily rental?",
+      "answer": "Yes, the daily rental includes 250 km. Additional kilometers will be charged at AED 15/km.",
+      "_id": {
+        "$oid": "68b5d8e92781b3d3b101d63e"
+      }
+    }
+  ],
+  "videos": [],
+  "createdAt": {
+    "$date": "2025-09-01T17:33:29.222Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T17:33:29.222Z"
+  },
+  "__v": 0
+}]

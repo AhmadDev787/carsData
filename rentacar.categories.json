@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "68a7430c0cf56dd2f185713e"
+  },
+  "name": "Test Category",
+  "slug": "test-category",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a8b578102885f3940231d5"
+  },
+  "name": "Sedan",
+  "slug": "sedan",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade2724bd85f443408e3a4"
+  },
+  "name": "Super Cars",
+  "slug": "super-cars",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ade5034bd85f443408e3d5"
+  },
+  "name": "Luxury",
+  "slug": "luxury",
+  "__v": 0
+}]

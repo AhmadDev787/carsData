@@ -1,0 +1,29 @@
+[{
+  "_id": {
+    "$oid": "68a9bca9d55d6e92928f2042"
+  },
+  "__v": 0,
+  "addons": [
+    {
+      "name": "With Driver",
+      "price": 2000,
+      "_id": {
+        "$oid": "68adf51b87e8babc9025b5ee"
+      }
+    },
+    {
+      "name": "Full Insurance",
+      "price": 2500,
+      "_id": {
+        "$oid": "68adf51b87e8babc9025b5ef"
+      }
+    },
+    {
+      "name": "With Full Tank",
+      "price": 3000,
+      "_id": {
+        "$oid": "68adf51b87e8babc9025b5f0"
+      }
+    }
+  ]
+}]
